@@ -1,0 +1,40 @@
+# Build outputs
+# (Not using legacy x64/x86/Win32/ARM platform-folder patterns here — this is an
+# SDK-style project where all build output already lives under bin/ and obj/, and
+# an unanchored "Win32/" pattern would incorrectly match the Core/Win32/ source folder.)
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache, options, and user-specific files
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+# Debug symbols
+*.pdb
+
+# Build/release artifacts — produced by `dotnet publish`, not source
+*.zip
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
